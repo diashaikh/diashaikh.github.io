@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dia Shaikh | Data Science Portfolio</title>
+  <meta name="description" content="Dia Shaikh's portfolio in Data Science and Business Analytics.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: #0b1020;
+      color: #edf2f7;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 22px 8%; border-bottom: 1px solid #263149;
+      position: sticky; top: 0; background: #0b1020; z-index: 10;
+    }
+    .logo { font-size: 22px; font-weight: bold; }
+    nav a { color: #b8c4d8; margin-left: 20px; font-size: 14px; }
+    nav a:hover, .accent { color: #75d5c2; }
+    section { padding: 85px 10%; }
+    .hero { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; }
+    .eyebrow { color: #75d5c2; letter-spacing: 3px; font-size: 13px; }
+    h1 { font-size: clamp(42px, 7vw, 76px); line-height: 1.12; margin: 18px 0; }
+    h2 { font-size: 32px; margin-bottom: 24px; }
+    h3 { margin-bottom: 10px; }
+    p { color: #b8c4d8; max-width: 760px; }
+    .hero p { font-size: 18px; }
+    .button {
+      display: inline-block; margin-top: 28px; padding: 12px 22px;
+      border: 1px solid #75d5c2; border-radius: 7px;
+      color: #75d5c2; width: fit-content;
+    }
+    .button:hover { background: #75d5c2; color: #0b1020; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .card {
+      background: #141d31; border: 1px solid #263149;
+      border-radius: 12px; padding: 24px;
+    }
+    .card p { font-size: 14px; }
+    .tag {
+      display: inline-block; margin: 12px 5px 0 0; padding: 4px 9px;
+      border-radius: 20px; background: #223247; color: #75d5c2; font-size: 12px;
+    }
+    .muted { color: #8492a9; font-size: 14px; }
+    footer { padding: 28px 10%; border-top: 1px solid #263149; color: #8492a9; }
+    @media(max-width: 650px) {
+      nav { align-items: flex-start; gap: 12px; flex-direction: column; }
+      nav a { margin: 0 12px 0 0; }
+      section { padding: 65px 7%; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#">Dia Shaikh<span class="accent">.</span></a>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="eyebrow">DATA SCIENCE · BUSINESS ANALYTICS</div>
+  <h1>Turning data<br>into <span class="accent">insights.</span></h1>
+  <p>
+    Hi, I'm Dia Shaikh — a final-year Data Science & Business Analytics
+    student at HSNC University, Mumbai. I'm interested in data analytics,
+    business intelligence and using data to solve real-world problems.
+  </p>
+  <a class="button" href="#projects">Explore my projects ↘</a>
+</section>
+
+<section id="about">
+  <div class="eyebrow">GET TO KNOW ME</div>
+  <h2>About Me</h2>
+  <p>
+    I'm pursuing a Bachelor's degree in Data Science & Business Analytics
+    at HSNC University, Mumbai. I enjoy working with data, exploring
+    patterns and turning information into meaningful insights.
+    I'm continuously developing my technical and analytical skills
+    through academic projects, internships and independent learning.
+  </p>
+</section>
+
+<section id="skills">
+  <div class="eyebrow">WHAT I WORK WITH</div>
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Programming & Data</h3>
+      <span class="tag">Python</span><span class="tag">SQL</span>
+    </div>
+    <div class="card">
+      <h3>Data Visualisation</h3>
+      <span class="tag">Power BI</span><span class="tag">Tableau</span>
+    </div>
+    <div class="card">
+      <h3>Productivity</h3>
+      <span class="tag">Advanced Excel</span>
+    </div>
+    <div class="card">
+      <h3>Analytics</h3>
+      <span class="tag">Data Analysis</span><span class="tag">Machine Learning</span>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="eyebrow">MY JOURNEY</div>
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>AI Developer Intern · ICODEJR</h3>
+    <div class="muted">Dubai, UAE · April – July 2026</div>
+    <p>
+      Contributed to AI learning product workflows, LMS quality testing,
+      spreadsheet-based tracking, progress reporting and feedback analysis.
+      Also explored opportunities to improve product and user experience.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="eyebrow">WHAT I'VE BUILT</div>
+  <h2>Featured Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Air Quality Prediction</h3>
+      <p>Machine learning project exploring air quality indicators and prediction using XGBoost.</p>
+      <span class="tag">Python</span><span class="tag">XGBoost</span>
+      <p class="muted">Project demo coming soon.</p>
+    </div>
+    <div class="card">
+      <h3>Student Placement Prediction</h3>
+      <p>A classification project exploring student placement predictions using Logistic Regression.</p>
+      <span class="tag">Python</span><span class="tag">Streamlit</span>
+      <p class="muted">Project demo coming soon.</p>
+    </div>
+    <div class="card">
+      <h3>Student Budget Analyzer</h3>
+      <p>An exploratory project analysing student spending patterns and customer segments.</p>
+      <span class="tag">Python</span><span class="tag">K-Means</span>
+      <p class="muted">Project demo coming soon.</p>
+    </div>
+    <div class="card">
+      <h3>Customer Churn Prediction</h3>
+      <p>A data analytics and machine learning project exploring customer churn.</p>
+      <span class="tag">Python</span><span class="tag">SQL</span>
+      <p class="muted">Project details coming soon.</p>
+    </div>
+    <div class="card">
+      <h3>HR Attrition & Sales Analytics</h3>
+      <p>Exploring workforce and sales data to identify patterns and business insights.</p>
+      <span class="tag">Analytics</span><span class="tag">Visualisation</span>
+      <p class="muted">Project details coming soon.</p>
+    </div>
+    <div class="card">
+      <h3>Sales Performance Dashboard</h3>
+      <p>A dashboard concept for exploring sales performance and business metrics.</p>
+      <span class="tag">Power BI</span><span class="tag">Analytics</span>
+      <p class="muted">Project demo coming soon.</p>
+    </div>
+  </div>
+  <p class="muted" style="margin-top:18px">
+    Some project demos and portfolio re-implementations are being prepared.
+    Dataset sources and demo-data limitations will be disclosed with each project.
+  </p>
+</section>
+
+<section id="certifications">
+  <div class="eyebrow">CONTINUOUS LEARNING</div>
+  <h2>Certifications</h2>
+  <div class="grid">
+    <div class="card"><h3>Deloitte</h3><p>Data Analytics Job Simulation · Forage</p></div>
+    <div class="card"><h3>BCG</h3><p>Data Science Job Simulation · Forage</p></div>
+    <div class="card"><h3>BCG</h3><p>Strategy Job Simulation · Forage</p></div>
+    <div class="card"><h3>British Airways</h3><p>Job Simulation · Forage</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="eyebrow">LET'S CONNECT</div>
+  <h2>Get in touch.</h2>
+  <p>I'm open to learning opportunities, internships and meaningful collaborations in data and analytics.</p>
+  <a class="button" href="https://github.com/diashaikh" target="_blank">GitHub ↗</a>
+  <a class="button" href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
+</section>
+
+<footer>© 2026 Dia Shaikh · Built with curiosity and data.</footer>
+
+</body>
+</html>
